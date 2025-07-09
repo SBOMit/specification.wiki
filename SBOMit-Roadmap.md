@@ -1,50 +1,67 @@
-Thrust 1: Tools and Community: Strengthening the Foundation of SBOMit
-Core Principles:
-- Neutrality: Promote unbiased development by hosting SBOMit under the Linux Foundation's umbrella.
-- Support: Provide comprehensive guidance for tool integration by tooling providers.
-- Inclusivity: Foster a community space that values and listens to all voices.
+## **Thrust 1: Tools and Community – Strengthening the Foundation of SBOMit**
 
-Milestones:
-- Preliminary: Establish a diverse community with key players from major tech companies and initiate collaborations with notable tooling providers.
-- Short-Term: Engage various stakeholders including notable industry players for involvement and form subcommittees for streamlined operations.
-- Mid-Term: Focus on advancing SBOMit's next phase, collaborating with leading groups and performing interoperability tests.
-- Long-Term: Expand the steering committee's diversity and establish sector-specific user groups with a focus on advanced testing.
-- Sustainability: Evolve towards a self-reliant model, possibly shifting to maintenance mode, in line with established open-source projects.
+### **Core Principles**
 
-Evaluation:
-- Seek diverse leadership with representatives from multiple institutions.
-- Collaborate with a variety of tooling providers, aiming for significant engagement within the first year.
+* **Neutrality:** SBOMit is now officially hosted under the Linux Foundation’s OpenSSF sandbox, reinforcing neutrality and open governance.
+* **Support:** Tooling guidance has been initiated with early adopters like TestifySec and BOMCtl, demonstrating practical integration pathways.
+* **Inclusivity:** Held the first SBOMit Workshop in Washington, D.C., engaging diverse voices from academia, industry, and government.
 
-Thrust 2: Expanding Reach through Broad End-User Adoption
-Strategy:
-- Focus on widespread adoption across various sectors to enhance global visibility and facilitate integration.
-- Collaborate with regulatory bodies to foster adoption, drawing on past experiences.
+### **Updated Milestones**
 
-Milestones:
-- Preliminary: Partner with different sectors such as finance, IoT, and defense.
-- Short-Term: Collaborate with early adopters in sectors like healthcare and education.
-- Mid-Term: Promote integration of advanced phases, launch educational materials, and organize the first SBOMit conference.
-- Long-Term: Emphasize adoption of advanced phases, establish a knowledge hub, and host subsequent conferences.
-- Sustainability: As the community grows, transition to a self-sustaining model with a focus on community-led enhancements and regular events.
+* **Preliminary:** ✅ *Completed* — Established an initial community through the OpenSSF sandbox and early workshop event.
+* **Short-Term:** ✅ *Completed/Ongoing* — Engaged stakeholders through KubeCon Japan 2025 and initiated subcommittee discussions around specification and tooling.
+* **Mid-Term:** *In Progress* — Advancing Phase 2 tooling and engaging maintainers of SPDX and CycloneDX for interoperability alignment.
+* **Long-Term:** *Planned* — Broaden steering committee participation, develop sector-specific feedback loops (e.g., financial services, healthcare).
+* **Sustainability:** *Planned* — Move toward a contributor-driven maintenance model, supported by open-source best practices.
 
-Evaluation:
-- Measure success by the extent and depth of adoption across sectors.
-- Secure leading adopters in each sector and aim for significant adoption rates.
+### **Evaluation**
 
-Thrust 3: Aligning Stakeholders: Formalizing SBOMit Specification
-Problem:
-- Address inconsistencies in SBOMit that could lead to tool incompatibility, errors, and security risks.
-Strategy:
-- Develop a clear SBOMit specification, targeting international standardization.
+* Representation from NYU, University of Maryland, TestifySec, BOMCtl, and OpenSSF.
+* Active collaboration with at least three tooling providers and early adopters within the first year.
 
-Milestones:
-- Preliminary: Draft an initial specification and establish a community-driven refinement process.
-- Short-Term: Collaborate with stakeholders to finalize the initial phase of SBOMit specification and start an improvement proposal process.
-- Mid-Term: Finalize the core specification and refine the proposal process.
-- Long-Term: Achieve international standardization, conduct interoperability tests, and introduce a task force for centralized tooling providers.
-- Sustainability: With a well-established specification and testing suite, transition to a self-sustaining model.
+---
 
-Evaluation:
-- Monitor the frequency of specification updates, focusing on regular minor and informational changes.
-- Track the proposal process's throughput and resolution rates, aiming for efficient processing and resolution.
-- Ensure low conformance issues with known tooling providers, maintaining minimal discrepancies that don't affect end users.
+## **Thrust 2: Expanding Reach through Broad End-User Adoption**
+
+### **Strategy**
+
+* Prioritize adoption through practical integrations and targeted outreach at security and policy conferences.
+* Use partnerships with institutional players like DTCC and engagement with regulators to shape policy-aligned use cases.
+
+### **Updated Milestones**
+
+* **Preliminary:** ✅ *Completed* — Initiated cross-sector partnerships including DTCC (finance) and conversations with government bodies (e.g., CISA).
+* **Short-Term:** ✅ *Completed/Ongoing* — Engaged early adopters in the education and compliance space; integrated into NYU’s VIP course.
+* **Mid-Term:** *In Progress* — Development of Phase 2 tooling to support more advanced use cases; begin drafting learning materials for onboarding.
+* **Long-Term:** *Planned* — Host the second SBOMit workshop or mini-conference; launch a public knowledge base and case study library.
+* **Sustainability:** *Planned* — Build a self-sustaining user base and recurring contributor programs with support from community-led steering.
+
+### **Evaluation**
+
+* Adoption demonstrated through BOMCtl integration and pilot feedback from DTCC and Maryland.
+* Training over 35 students at NYU (undergrad + grad) with real-world contributions.
+
+---
+
+## **Thrust 3: Aligning Stakeholders – Formalizing the SBOMit Specification**
+
+### **Problem**
+
+* Early experimentation exposed inconsistencies in SBOM enrichment and tooling expectations, emphasizing the need for clear, stable specifications.
+
+### **Strategy**
+
+* Use SBOMit spec version 0.1.0 as the foundation for feedback, with a structured SIP (SBOMit Improvement Proposal) process and alignment with SPDX/CycloneDX communities.
+
+### **Updated Milestones**
+
+* **Preliminary:** ✅ *Completed* — Released version 0.1.0 of the SBOMit specification.
+* **Short-Term:** ✅ *Completed/Ongoing* — Started collecting implementer feedback and established the initial SIP process.
+* **Mid-Term:** *In Progress* — Plan to release version 0.2.0 incorporating interoperability input; start formal conformance guidance and interoperability testing with BOMCtl/TestifySec.
+* **Long-Term:** *Planned* — Work toward international standardization (e.g., through OpenSSF, SPDX WG); introduce a conformance toolkit and shared testing infrastructure.
+* **Sustainability:** *Planned* — Mature the specification and SIP system into a stable, community-driven process.
+
+### **Evaluation**
+
+* Specification tracked via GitHub, with active issues and update cadence.
+* Early implementation and feedback cycles ongoing; no critical conformance issues identified with current adopters.
